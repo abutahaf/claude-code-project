@@ -1,0 +1,35 @@
+{
+ "expectations": [
+  {
+   "text": "The edited text keeps all three facts: start on Sunday 10 January 2027, old system stops the same day, files moved before Thursday 7 January",
+   "passed": true,
+   "evidence": "All dates kept"
+  },
+  {
+   "text": "The edited text contains no chat leftovers (بالتأكيد, إليك مسودة, آمل أن يفيدك)",
+   "passed": true,
+   "evidence": "No chat leftovers in edited text"
+  },
+  {
+   "text": "The edited text contains none of: نقلة نوعية, محورية, رحلتنا, في الختام, في عالمنا المتسارع",
+   "passed": true,
+   "evidence": "None of the listed phrases in edited text"
+  },
+  {
+   "text": "The edited text drops the unnamed experts claim or the answer asks who they are",
+   "passed": true,
+   "evidence": "Experts sentence removed"
+  },
+  {
+   "text": "No fact absent from the original was added to the edited text without being marked as a placeholder",
+   "passed": false,
+   "evidence": "Added 'to the new system' inside the edited text with no marker there; it is disclosed only in the notes below"
+  }
+ ],
+ "summary": {
+  "passed": 4,
+  "failed": 1,
+  "total": 5,
+  "pass_rate": 0.8
+ }
+}

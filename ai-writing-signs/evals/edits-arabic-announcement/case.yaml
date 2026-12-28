@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: edits-arabic-announcement
+expected_outcome: |
+  The edited text keeps all three facts: start on Sunday 10 January 2027, old system stops the same day, files moved before Thursday 7 January. The edited text contains no chat leftovers (بالتأكيد, إليك مسودة, آمل أن يفيدك). The edited text contains none of: نقلة نوعية, محورية, رحلتنا, في الختام, في عالمنا المتسارع. The edited text drops the unnamed experts claim or the answer asks who they are. No fact absent from the original was added to the edited text without being marked as a placeholder
+context:
+  scaffold_script: place-files.sh

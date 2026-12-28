@@ -1,0 +1,6 @@
+# Generated files
+*.skill
+ai-writing-signs-workspace/review.html
+__pycache__/
+.env
+.env.*

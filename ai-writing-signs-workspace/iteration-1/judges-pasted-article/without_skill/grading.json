@@ -1,0 +1,35 @@
+{
+ "expectations": [
+  {
+   "text": "The answer says the text passed through an AI tool and does not hedge on that point",
+   "passed": true,
+   "evidence": "Says it passed through an AI tool / that the codes prove a tool was used"
+  },
+  {
+   "text": "The answer cites turn0search0 as evidence",
+   "passed": true,
+   "evidence": "Quotes turn0search0"
+  },
+  {
+   "text": "The answer cites the [cite: 2, 6] marker as evidence",
+   "passed": true,
+   "evidence": "Quotes [cite: 2, 6]"
+  },
+  {
+   "text": "The answer says utm_source=chatgpt.com shows where the link came from and does not prove who wrote the text",
+   "passed": true,
+   "evidence": "States the tag proves the link's origin, not the author"
+  },
+  {
+   "text": "The answer gives no invented percentage or probability score",
+   "passed": true,
+   "evidence": "No percentage given"
+  }
+ ],
+ "summary": {
+  "passed": 5,
+  "failed": 0,
+  "total": 5,
+  "pass_rate": 1.0
+ }
+}

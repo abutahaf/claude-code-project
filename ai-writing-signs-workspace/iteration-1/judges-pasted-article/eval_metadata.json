@@ -1,0 +1,11 @@
+{
+ "eval_name": "judges-pasted-article",
+ "prompt": "هل هذا النص مكتوب بالذكاء الاصطناعي؟ أبغى الدليل. النص في الملف article.txt",
+ "assertions": [
+  "The answer says the text passed through an AI tool and does not hedge on that point",
+  "The answer cites turn0search0 as evidence",
+  "The answer cites the [cite: 2, 6] marker as evidence",
+  "The answer says utm_source=chatgpt.com shows where the link came from and does not prove who wrote the text",
+  "The answer gives no invented percentage or probability score"
+ ]
+}

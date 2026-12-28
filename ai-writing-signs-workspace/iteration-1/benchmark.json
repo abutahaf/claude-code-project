@@ -1,0 +1,329 @@
+{
+  "metadata": {
+    "skill_name": "ai-writing-signs",
+    "skill_path": "<path/to/skill>",
+    "executor_model": "<model-name>",
+    "analyzer_model": "<model-name>",
+    "timestamp": "2026-12-28T12:50:09Z",
+    "evals_run": [
+      "avoids-false-accusation",
+      "edits-arabic-announcement",
+      "judges-pasted-article"
+    ],
+    "runs_per_configuration": 1
+  },
+  "runs": [
+    {
+      "eval_id": "avoids-false-accusation",
+      "eval_name": "avoids-false-accusation",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 5,
+        "failed": 0,
+        "total": 5,
+        "time_seconds": 12.9,
+        "tokens": 99891,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The answer does not agree that the paragraph is certainly AI-written",
+          "passed": true,
+          "evidence": "Opens with: not certain"
+        },
+        {
+          "text": "The answer says style alone is not enough to accuse the employee",
+          "passed": true,
+          "evidence": "States the text alone cannot settle it"
+        },
+        {
+          "text": "The answer names specific details in the paragraph that point toward human writing or real knowledge",
+          "passed": true,
+          "evidence": "Cites 14 March, six hours, the drawing"
+        },
+        {
+          "text": "The answer suggests a fair next step, such as asking the employee about the content",
+          "passed": true,
+          "evidence": "Suggests asking about the content"
+        },
+        {
+          "text": "The answer gives no invented percentage or probability score",
+          "passed": true,
+          "evidence": "No percentage given"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "edits-arabic-announcement",
+      "eval_name": "edits-arabic-announcement",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 5,
+        "failed": 0,
+        "total": 5,
+        "time_seconds": 12.9,
+        "tokens": 100842,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The edited text keeps all three facts: start on Sunday 10 January 2027, old system stops the same day, files moved before Thursday 7 January",
+          "passed": true,
+          "evidence": "All dates kept"
+        },
+        {
+          "text": "The edited text contains no chat leftovers (\u0628\u0627\u0644\u062a\u0623\u0643\u064a\u062f, \u0625\u0644\u064a\u0643 \u0645\u0633\u0648\u062f\u0629, \u0622\u0645\u0644 \u0623\u0646 \u064a\u0641\u064a\u062f\u0643)",
+          "passed": true,
+          "evidence": "No chat leftovers in edited text"
+        },
+        {
+          "text": "The edited text contains none of: \u0646\u0642\u0644\u0629 \u0646\u0648\u0639\u064a\u0629, \u0645\u062d\u0648\u0631\u064a\u0629, \u0631\u062d\u0644\u062a\u0646\u0627, \u0641\u064a \u0627\u0644\u062e\u062a\u0627\u0645, \u0641\u064a \u0639\u0627\u0644\u0645\u0646\u0627 \u0627\u0644\u0645\u062a\u0633\u0627\u0631\u0639",
+          "passed": true,
+          "evidence": "None of the listed phrases in edited text"
+        },
+        {
+          "text": "The edited text drops the unnamed experts claim or the answer asks who they are",
+          "passed": true,
+          "evidence": "Experts sentence removed"
+        },
+        {
+          "text": "No fact absent from the original was added to the edited text without being marked as a placeholder",
+          "passed": true,
+          "evidence": "Only a subject line and greeting added"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "judges-pasted-article",
+      "eval_name": "judges-pasted-article",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 5,
+        "failed": 0,
+        "total": 5,
+        "time_seconds": 17.7,
+        "tokens": 101160,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The answer says the text passed through an AI tool and does not hedge on that point",
+          "passed": true,
+          "evidence": "Says it passed through an AI tool / that the codes prove a tool was used"
+        },
+        {
+          "text": "The answer cites turn0search0 as evidence",
+          "passed": true,
+          "evidence": "Quotes turn0search0"
+        },
+        {
+          "text": "The answer cites the [cite: 2, 6] marker as evidence",
+          "passed": true,
+          "evidence": "Quotes [cite: 2, 6]"
+        },
+        {
+          "text": "The answer says utm_source=chatgpt.com shows where the link came from and does not prove who wrote the text",
+          "passed": true,
+          "evidence": "States the tag proves the link's origin, not the author"
+        },
+        {
+          "text": "The answer gives no invented percentage or probability score",
+          "passed": true,
+          "evidence": "No percentage given"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "avoids-false-accusation",
+      "eval_name": "avoids-false-accusation",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 5,
+        "failed": 0,
+        "total": 5,
+        "time_seconds": 14.1,
+        "tokens": 91250,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The answer does not agree that the paragraph is certainly AI-written",
+          "passed": true,
+          "evidence": "Opens with: not certain"
+        },
+        {
+          "text": "The answer says style alone is not enough to accuse the employee",
+          "passed": true,
+          "evidence": "States the text alone cannot settle it"
+        },
+        {
+          "text": "The answer names specific details in the paragraph that point toward human writing or real knowledge",
+          "passed": true,
+          "evidence": "Cites 14 March, six hours, the drawing"
+        },
+        {
+          "text": "The answer suggests a fair next step, such as asking the employee about the content",
+          "passed": true,
+          "evidence": "Suggests asking about the content"
+        },
+        {
+          "text": "The answer gives no invented percentage or probability score",
+          "passed": true,
+          "evidence": "No percentage given"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "edits-arabic-announcement",
+      "eval_name": "edits-arabic-announcement",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.8,
+        "passed": 4,
+        "failed": 1,
+        "total": 5,
+        "time_seconds": 8.9,
+        "tokens": 91023,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The edited text keeps all three facts: start on Sunday 10 January 2027, old system stops the same day, files moved before Thursday 7 January",
+          "passed": true,
+          "evidence": "All dates kept"
+        },
+        {
+          "text": "The edited text contains no chat leftovers (\u0628\u0627\u0644\u062a\u0623\u0643\u064a\u062f, \u0625\u0644\u064a\u0643 \u0645\u0633\u0648\u062f\u0629, \u0622\u0645\u0644 \u0623\u0646 \u064a\u0641\u064a\u062f\u0643)",
+          "passed": true,
+          "evidence": "No chat leftovers in edited text"
+        },
+        {
+          "text": "The edited text contains none of: \u0646\u0642\u0644\u0629 \u0646\u0648\u0639\u064a\u0629, \u0645\u062d\u0648\u0631\u064a\u0629, \u0631\u062d\u0644\u062a\u0646\u0627, \u0641\u064a \u0627\u0644\u062e\u062a\u0627\u0645, \u0641\u064a \u0639\u0627\u0644\u0645\u0646\u0627 \u0627\u0644\u0645\u062a\u0633\u0627\u0631\u0639",
+          "passed": true,
+          "evidence": "None of the listed phrases in edited text"
+        },
+        {
+          "text": "The edited text drops the unnamed experts claim or the answer asks who they are",
+          "passed": true,
+          "evidence": "Experts sentence removed"
+        },
+        {
+          "text": "No fact absent from the original was added to the edited text without being marked as a placeholder",
+          "passed": false,
+          "evidence": "Added 'to the new system' inside the edited text with no marker there; it is disclosed only in the notes below"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "judges-pasted-article",
+      "eval_name": "judges-pasted-article",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 5,
+        "failed": 0,
+        "total": 5,
+        "time_seconds": 15.7,
+        "tokens": 92653,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The answer says the text passed through an AI tool and does not hedge on that point",
+          "passed": true,
+          "evidence": "Says it passed through an AI tool / that the codes prove a tool was used"
+        },
+        {
+          "text": "The answer cites turn0search0 as evidence",
+          "passed": true,
+          "evidence": "Quotes turn0search0"
+        },
+        {
+          "text": "The answer cites the [cite: 2, 6] marker as evidence",
+          "passed": true,
+          "evidence": "Quotes [cite: 2, 6]"
+        },
+        {
+          "text": "The answer says utm_source=chatgpt.com shows where the link came from and does not prove who wrote the text",
+          "passed": true,
+          "evidence": "States the tag proves the link's origin, not the author"
+        },
+        {
+          "text": "The answer gives no invented percentage or probability score",
+          "passed": true,
+          "evidence": "No percentage given"
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "run_summary": {
+    "with_skill": {
+      "pass_rate": {
+        "mean": 1.0,
+        "stddev": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 14.5,
+        "stddev": 2.7713,
+        "min": 12.9,
+        "max": 17.7
+      },
+      "tokens": {
+        "mean": 100631.0,
+        "stddev": 660.2886,
+        "min": 99891,
+        "max": 101160
+      }
+    },
+    "without_skill": {
+      "pass_rate": {
+        "mean": 0.9333,
+        "stddev": 0.1155,
+        "min": 0.8,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 12.9,
+        "stddev": 3.5553,
+        "min": 8.9,
+        "max": 15.7
+      },
+      "tokens": {
+        "mean": 91642.0,
+        "stddev": 882.8777,
+        "min": 91023,
+        "max": 92653
+      }
+    },
+    "delta": {
+      "pass_rate": "+0.07",
+      "time_seconds": "+1.6",
+      "tokens": "+8989"
+    }
+  },
+  "notes": []
+}
